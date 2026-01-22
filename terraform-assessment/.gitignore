@@ -1,0 +1,142 @@
+    
+# Local .terraform directories
+**/.terraform/*
+
+# Terraform state files - NEVER commit these (contain sensitive data)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files (contain sensitive data like passwords and IPs)
+*.tfvars
+*.tfvars.json
+
+# Keep the example file
+!terraform.tfvars.example
+
+# Override files as they are usually used to override resources locally
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI configuration files
+.terraformrc
+terraform.rc
+
+# Terraform lock file (some teams commit this, others don't)
+# Uncomment if you want to ignore it
+# .terraform.lock.hcl
+
+
+# SSH Keys
+# =========
+*.pem
+*.key
+*.ppk
+id_rsa
+id_rsa.pub
+
+
+# AWS Credentials
+# ===============
+credentials
+*.credentials
+.aws/
+
+
+# IDE and Editor Files
+# ====================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+
+# Operating System Files
+# ======================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+
+# Project Specific
+# ================
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+
+# Archive files (unless specifically needed)
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Don't ignore evidence folder but ignore large files in it
+evidence/*.mp4
+evidence/*.mov
+evidence/*.avi
+
+
+# Scripts output
+output/
+*.out
+
+
+# Keep Important Files
+# ====================
+# Use ! to negate (keep these files)
+
+!terraform.tfvars.example
+!README.md
+!.gitignore

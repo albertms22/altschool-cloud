@@ -1,0 +1,14 @@
+# AWS Configuration
+aws_region = "us-east-1"
+
+# Instance Types
+bastion_instance_type = "t3.micro"
+web_instance_type     = "t3.micro"
+db_instance_type      = "t3.small"
+
+# Your IP address for SSH access (Get it from https://whatismyip.com)
+# Format: "X.X.X.X/32"
+my_ip = "0.0.0.0/32"  # REPLACE WITH YOUR ACTUAL IP
+
+# SSH Password for server access
+ssh_password = "TechCorp2024!"  # CHANGE THIS TO A SECURE PASSWORD
